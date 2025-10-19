@@ -1,3 +1,32 @@
+# Amit Raut – Portfolio (React + TailwindCSS + Framer Motion)
+
+Modern, responsive portfolio with dark mode, i18n, animations, SEO, and PWA.
+
+## Scripts
+
+- `npm start` – Dev server
+- `npm run build` – Production build
+
+## Customize
+
+- Content: `src/sample/data.js` (name, role, tagline, projects, experience, education, blogs)
+- Contact: `src/pages/ContactPage.jsx` (EmailJS IDs, social links)
+- Theme: `tailwind.config.js`, globals in `src/index.css`
+- i18n: `src/i18n.js`
+
+## Features
+
+- TailwindCSS dark/light with persistence
+- Framer Motion animations
+- Projects with filter + modal
+- Experience & Education timeline
+- Blog (markdown)
+- SEO (OpenGraph/meta) and PWA (offline)
+
+## Deploy
+
+- Netlify/Vercel: build command `npm run build`, publish `build/`
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
